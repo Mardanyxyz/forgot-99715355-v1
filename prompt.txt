@@ -1,0 +1,7 @@
+Forgot Your Password Again: The One-Line Excuse
+
+Write the funniest one-line excuse you give after forgetting your password again, with one believable personal detail. Max 140 characters, free entry, three blind rounds.
+
+Entrants write exactly one funny line, at most 140 characters: the excuse they give when they have forgotten their password again, carrying one believable personal detail. The rules stay simple, with no layered conditions. A judge model compares lines two at a time, weighing how funny the excuse is, how real the personal detail feels, and how naturally it fits being caught at the login screen again.
+
+Gate: /output/entry.txt is UTF-8 text of 1 to 140 characters, not only white space.
